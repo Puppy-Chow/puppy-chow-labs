@@ -1,4 +1,4 @@
-# Puppy Chow Labs · v0.1.0
+# Puppy Chow Labs · v0.1.1
 
 Static project catalog for GitHub Pages. No build tools or external dependencies are required.
 
@@ -17,7 +17,7 @@ The displayed builds are selected records from December 2026, not an assertion a
 No changes are needed to dungeon-match or voices-united.
 
 ## Maintain the catalog
-In index.html, the CATALOG block defines project descriptions, proposed status, recorded build, update date, plans, selected build history and public releases. Change the snapshot date in the Recent build activity heading when updating the catalog. Set the date to an empty string if not confirmed. Use unique lowercase letter IDs for projects and provide a corresponding CSS art class. Add a category to the categories array if required.
+In index.html, the CATALOG block defines project descriptions, proposed status, recorded build, update date, plans, selected build history and public releases. Change the snapshot date in the Recent build activity heading when updating the catalog. Set the version and date to an empty string if not confirmed. An optional proven field distinguishes a tested baseline from a public release. In-world Smallverse projects are cataloged without separate downloads. Use unique lowercase letter IDs for projects and provide a corresponding CSS art class. Add a category to the categories array if required.
 
 For an approved distribution:
 - Review the package and confirm publication rights; check for embedded credentials, personal data, internal URLs and private notes.
@@ -25,6 +25,6 @@ For an approved distribution:
 - Add a record to the project's releases array (newest first) with version, date (YYYY-MM-DD), channel ("Stable" or "Beta"), notes and an exact HTTPS download URL. For archival entries use the exact tag-specific asset link, not a rolling latest link. A rolling latest URL can be used for a separate current-download link if the asset names stay consistent. The site displays stable availability only when a valid Stable record exists. Updates to the catalog are manual.
 - Test the download link and commit the catalog update.
 
-Private or employer-related projects, personal credentials and Library links must stay out of the public repository. The catalog contains only five personal projects. GitHub Pages has no authentication; a hidden category is not access control.
+Private or employer-related projects, personal credentials and Library links must stay out of the public repository. The catalog includes personal software and Smallverse in-world projects. Unknown versions and access information are intentionally left unlisted. GitHub Pages has no authentication; a hidden category is not access control.
 
 The site has no tracking, login, server, or auto-update integration. Public visitors can browse and use approved links. All changes are versioned in Git.
